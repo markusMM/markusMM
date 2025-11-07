@@ -2,8 +2,12 @@
 
 **Me?! It's me! - A data enthusiast and scientist by heart!**
 
-<div style="display: flex; align-items: center;">
-  <div style="flex:1; padding-right: 10px;">
+<div style="display: flex; align-items: left;">
+  <div style="flex:1;  padding-right: 10px;">
+    <img src="./img/models/ising/ising.gif" alt="Image" style="max-width: 100%; height: auto;" /><br>
+    <i>Simulation of an Ising model building structure from cooling down.</i>
+  </div>
+  <div style="flex:2; padding-right: 10px;">
 
         - Full-Stack Developer
         - Data Scientist
@@ -20,13 +24,10 @@
         - Computational Fluid Dynamics
 
   </div>
-  <div style="flex:1;">
-    <img src="./img/models/ising/ising.gif" alt="Image" style="max-width: 100%; height: auto;" /><br>
-    <italic>Simulation of an Ising model building structure from cooling down.</italic>
-  </div>
 </div>
+<br><br>
 
-I live to manage, process, explore and teach about data!
+**I live to manage, process, explore and teach about data!**
 
 This page is, of course, under construction and will gather some important, some interesting and mostly some amusing sub pages.
 
@@ -56,7 +57,7 @@ Focus on:
 - Computational Fluid Dynamics
 - Computational Neuroscience
 - ML Engineering
-- Sofeware Engineering
+- Software Engineering
 
 
 ### MSc/BSc Studies
